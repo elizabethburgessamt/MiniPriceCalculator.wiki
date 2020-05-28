@@ -2,3 +2,4 @@ I had some issues with setting up the localdb as described in Pro ASP.NET, so I 
 
 * [Product](https://github.com/elizabethburgessamt/MiniPriceCalculator/wiki/Table:-Product)
 * [Order](https://github.com/elizabethburgessamt/MiniPriceCalculator/wiki/Table:-Order)
+* [UserInfo](https://github.com/elizabethburgessamt/MiniPriceCalculator/wiki/Table:-UserInfo)

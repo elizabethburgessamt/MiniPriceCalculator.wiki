@@ -7,3 +7,8 @@ This project serves a few purposes:
 4. Once this project is code complete, I plan on setting up my own web server to host this site.
 
 For the time being, I am following the projects described in the book Pro ASP.NET MVC 5 (link to the amazon page [here](https://www.amazon.com/gp/product/1430265299/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)).  I plan to expand greatly on this, however.
+
+Currently, the site consists of 3 sections:
+* The Product List
+* The Cart, and
+* The Admin section
